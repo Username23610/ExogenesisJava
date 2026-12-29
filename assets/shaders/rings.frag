@@ -1,20 +1,16 @@
-#ifdef GL_ES
-precision highp float;
-#endif
-
 uniform sampler2D u_texture;
 uniform vec4 u_textureUV;
 
 uniform float u_opacity;
 
-uniform vec3 u_planet_pos;
-uniform vec3 u_sun_pos;
+uniform highp vec3 u_planet_pos;
+uniform highp vec3 u_sun_pos;
 
 uniform vec2 u_stroke;
-uniform float u_planet_radius;
+uniform highp float u_planet_radius;
 
 varying vec2 v_texCoords;
-varying vec3 v_position;
+varying highp vec3 v_position;
 
 const float pi = 3.14159265358979323;
 

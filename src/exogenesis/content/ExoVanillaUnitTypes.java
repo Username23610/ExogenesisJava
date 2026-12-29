@@ -398,6 +398,7 @@ public class ExoVanillaUnitTypes {
             }});
         }};
         tridentShip = new UnitType("trident"){{
+            constructor = UnitEntity::create;
             controller = u -> new CargoAI();
             mineTier = 2;
             mineSpeed = 7.3f;
@@ -887,6 +888,8 @@ public class ExoVanillaUnitTypes {
             }});
         }};
         directorShip = new ErekirUnitType("director"){{
+            constructor = UnitEntity::create;
+
             controller = u -> new CargoAI();
             mineTier = 2;
             mineSpeed = 7.3f;
